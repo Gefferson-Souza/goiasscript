@@ -21,9 +21,9 @@
   },
   "devDependencies": {
     "@jridgewell/trace-mapping": "0.3.31",
-    "@stryker-mutator/core": "10.0.0",
+    "@stryker-mutator/core": "10.2.0",
     "@stryker-mutator/vitest-runner": "10.0.0",
-    "acorn": "8.19.0",
+    "acorn": "8.19.2",
     "esbuild": "0.28.2",
     "fast-check": "4.10.2"
   }
